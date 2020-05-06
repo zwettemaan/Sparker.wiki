@@ -25,7 +25,7 @@ The Adobe Creative Cloud apps are heterogenous. From 10,000 feet up, they seem t
 
 As a result, for a newbie to get started with automating Adobe Creative Cloud apps is difficult. 
 
-Before even getting your feet wet with trivial scripts, you need to figure out how to get a trivial script to run, and that is _not_ trivial.
+Before even getting your feet wet with trivial scripts, you need to figure out how to get such trivial script to run, and that is _not_ trivial.
 
 Simply writing a 'hello world' and getting it to run is a major quagmire.
 
