@@ -11,7 +11,7 @@
 - All 'internals' are written as command-line scripts that are easy to read and study. 
 - Use whatever IDE (Integrated Development Environment) you prefer.
 - No need to type commands on a command line. Apart from a few exceptions, the command-line scripts can all be double-clicked in the Finder or Explorer to make them run. 
-- There are multiple Sparkers. Currently I have JSXSparker and CEPSparker. UXPSparker is on the cards.
+- There are multiple Sparkers, one per major area. Currently I have JSXSparker and CEPSparker. UXPSparker is on the cards. Other Sparkers are possible - the Sparker application is quite generic.
 
 ## Hide the uninteresting details
 
