@@ -58,7 +58,7 @@ The Sparker app itself is written in Xojo, and provided in the individual Sparke
 
 The Sparker app has very little magic: it is essentially a search-and-replace tool which looks for template source code and which replaces placeholders with selected values. It has some very limited preprocessor capabilities vaguely modelled on the C/C++ preprocessor.
 
-For example, the starter code might contain some source code which refers to a string "$$TARGET_APP$$". The Sparker app will find that and replace it with the actual application picked by the user (e.g. the string might become "InDesign").
+For example, the starter code might contain some source code which refers to a string `"$$TARGET_APP$$"`. The Sparker app will find that and replace it with the actual application picked by the user (e.g. the string might become `"InDesign"`).
 
 Apart from Sparker, everything else is spelled out in command-line scripts. You can open any of these scripts in a text editor and find out exactly what they do. I've made great efforts to make them readable.
 
